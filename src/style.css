@@ -503,3 +503,148 @@ html{scroll-padding-top:110px}
 }
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.project-tile.motion-item.motion-visible:hover,.credential-card.motion-item.motion-visible:hover{transform:translate3d(0,-8px,0);transition-delay:0ms}}
 @media(max-width:760px) and (prefers-reduced-motion:no-preference){.motion-item.motion-item:not(.motion-visible):not(:focus-within){transform:translate3d(0,28px,0);transition-delay:0ms}.motion-item.motion-item.motion-visible{transition-delay:0ms}}
+
+
+/* =========================================================
+   SHANJAYRAM PORTFOLIO — PHASE 1
+   Futuristic dark visual foundation.
+   Additive overrides only: existing React structure and
+   interactions remain unchanged.
+   ========================================================= */
+:root{
+  color-scheme:dark;
+  font-family:'DM Sans',Arial,sans-serif;
+  color:#e7edf7;
+  background:#080c14;
+  --bg-0:#080c14;
+  --bg-1:#0c1220;
+  --bg-2:#111b2c;
+  --panel:#101a2a;
+  --panel-raised:#142238;
+  --line:rgba(139,166,202,.18);
+  --text:#e7edf7;
+  --muted:#91a2bb;
+  --blue:#68b7ff;
+  --cyan:#70e2ed;
+  --violet:#a78bfa;
+  --motion-ease:cubic-bezier(.22,1,.36,1);
+}
+html,body{background:var(--bg-0);color:var(--text)}
+body{background-image:radial-gradient(ellipse at 78% 5%,rgba(39,91,155,.13),transparent 34%),radial-gradient(ellipse at 8% 48%,rgba(78,57,145,.08),transparent 30%)}
+::selection{background:#3975ad;color:#fff}
+button:focus-visible,a:focus-visible{outline-color:#70c9f2}
+.progress{background:linear-gradient(90deg,#55c7ec,#7c8cff)}
+.header{background:rgba(8,12,20,.88);border-bottom:1px solid var(--line);backdrop-filter:blur(22px)}
+.header.header-scrolled{background:rgba(8,12,20,.96);border-bottom-color:rgba(104,183,255,.24);box-shadow:0 12px 36px #0005}
+.wordmark{color:#edf4ff}.wordmark>span{color:var(--blue)}
+.wordmark small{border-left-color:var(--line);color:#91a2bb}
+.nav button,.nav a{color:#a8b6ca}.nav button:hover,.nav a:hover,.nav-active{color:var(--blue)!important}
+.nav a::after{background:linear-gradient(90deg,var(--blue),var(--violet))}
+.header-cta{color:#e7edf7;border-bottom-color:#5e9ed7}
+.nav-toggle{color:#e7edf7}
+.hero{background:transparent}
+.hero-top,.hero-bottom{color:#879ab5}
+.status-dot{background:#61d9b7;box-shadow:0 0 12px #61d9b780}
+.eyebrow{color:#a8b8d0}
+.accent,.hero-title .italic{color:var(--blue)}
+.hero-title{color:#f0f5ff}
+.hero-description{color:var(--muted)}
+.button{border-color:rgba(117,174,226,.42)}
+.button-dark{background:linear-gradient(135deg,#2266a8,#3656a5);color:#fff;box-shadow:0 10px 30px #1d5b9b35}
+.button-dark:hover{background:linear-gradient(135deg,#2b7dc5,#4c69c1)}
+.button-outline{background:rgba(14,24,40,.55);color:#dce9fb}
+.hero-bottom{border-top-color:var(--line)}
+.hero-bottom button{color:#a9bad0}
+.hero-art{background:radial-gradient(circle at 50% 45%,#19345a 0,#101d32 44%,#0b1321 78%);border:1px solid rgba(100,169,231,.25);box-shadow:inset 0 0 70px #3b7fc21a,0 24px 70px #0003}
+.hero-art:before,.visual-mint:before{background-image:linear-gradient(rgba(105,169,224,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(105,169,224,.08) 1px,transparent 1px)}
+.art-orbit{border-color:rgba(119,190,241,.32)}
+.art-caption,.art-bottom{color:#91b8dd}
+.art-card{background:linear-gradient(145deg,#172a45,#101a2b);border-color:#426184;box-shadow:15px 18px rgba(0,0,0,.24);color:#dceaff}
+.art-card strong{color:#dceaff}.art-card strong span{color:var(--cyan)}
+.work{background:linear-gradient(180deg,#0b111d,#0d1523);border-top:1px solid rgba(128,163,204,.1);border-bottom:1px solid rgba(128,163,204,.1)}
+.section-heading{border-top-color:var(--line)}
+.section-heading h2{color:#eaf1fc}
+.section-heading h2 em{color:var(--blue)}
+.section-heading>p{color:var(--muted)}
+.work-toolbar,.work-toolbar-left,.work-pulse,.work-count{color:#9aacc5}
+.work-filters button{background:#101b2c;border-color:var(--line);color:#a9bad0}
+.work-filters button[aria-pressed=true]{background:#1d4e7b;border-color:#4b9bda;color:#fff}
+.project-card,.project-tile{background:linear-gradient(145deg,#111d2e,#0e1726);border-color:var(--line);box-shadow:0 18px 55px #0003;color:var(--text)}
+.project-left{background:transparent}
+.project-meta,.project-kicker{color:#8ea4c1}
+.project-left h3,.project-tile-title{color:#edf4ff}
+.project-line{color:#c8d7eb}
+.project-summary,.project-tile-summary{color:#9aabc3}
+.tag-list span,.project-tile-tags span{border-color:rgba(128,166,207,.25);color:#a9c1dc;background:rgba(34,58,86,.24)}
+.text-link{color:#dcecff;border-bottom-color:#5b9fd7}
+.source-link{color:#a9c9e9}.private-label{color:#91a4bd}
+.project-image-button{background:#0c1422}
+.project-image-button .visual{background-color:#101e31}
+.visual-mint,.visual-peach,.visual-lilac,.visual-blue,.visual-ink{background:radial-gradient(circle at 50% 45%,#1a3655,#101a2a 72%)}
+.visual{color:#b9dcf8}
+.visual-index,.visual-caption{color:#9ab8d8}
+.visual-sheet{background:#15243a;box-shadow:16px 16px #050b14;border:1px solid #3a587a;color:#e6f0ff}
+.visual-sheet strong{color:#e8f1ff}.visual-sheet i{color:var(--cyan)}
+.sheet-bars b{background:#4c8dbb}
+.terminal{background:#071522;color:#9be6d4;box-shadow:20px 20px #050a12;border:1px solid #28506a}
+.terminal>div{border-bottom-color:#24475d;color:#83b9d7}
+.terminal small{color:#8ab4ca}.terminal em{color:#8ddce9}
+.project-foot{border-top-color:var(--line);color:#8397b1}
+.image-hover{background:#142238;color:#e5efff;border:1px solid var(--line)}
+.project-tile-cta{color:#a9d8ff}
+.work-after a{border-color:#5a9ed8;color:#c5ddf5}
+.manifesto{background:linear-gradient(125deg,#101d31,#17203b 60%,#171b34);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.marquee{border-bottom-color:var(--line);color:#dce8f7}
+.marquee i,.manifesto-inner em{color:var(--cyan)}
+.manifesto-inner{color:#edf4ff}
+.about{background:transparent}
+.about-grid{color:#e8f0fc}
+.about-large{color:#e8f0fc}
+.about-large em{color:var(--blue)}
+.about-detail{color:#a0b0c7}
+.fact{border-top-color:var(--line);color:#a5b7cf}
+.fact strong{color:#e4efff}
+.contact{background:linear-gradient(135deg,#101d30,#11182a 62%,#171b35);border-top:1px solid rgba(111,170,225,.2)}
+.contact-inner>.eyebrow{color:#9dc8ed}
+.contact h2{color:#f0f5ff}
+.contact h2 em{color:var(--cyan)}
+.contact p:not(.eyebrow){color:#a5b6ce}
+.contact-links a{border-bottom-color:var(--line);color:#e2edfb}
+.contact-links a:hover{color:var(--blue)}
+footer{background:#080c14;color:#8194ad;border-top:1px solid var(--line)}
+footer button{color:#b5c8df}
+.modal-layer{color:#e8f0fc}
+.modal-shade{background:rgba(1,5,12,.78)}
+.case-panel{background:#101a2a;color:#e7edf7;border:1px solid rgba(112,169,224,.24);box-shadow:0 30px 100px #0009}
+.case-top{border-bottom-color:var(--line)}
+.case-body,.case-intro,.case-detail{color:#a8b8ce}
+.case-panel h2,.case-panel h3,.case-panel h4{color:#edf4ff}
+.aura-showcase{background:linear-gradient(145deg,#0e1929,#11182a);border-color:rgba(106,169,228,.2);color:#e7effb}
+.aura-showcase-head,.aura-roadmap-heading{border-color:var(--line)}
+.aura-label,.aura-micro,.aura-roadmap-hint,.aura-roadmap-foot{color:#8da4c0}
+.aura-status{color:#83d8c4}
+.aura-showcase-copy h3{color:#edf4ff}
+.aura-showcase-copy>p:not(.aura-micro){color:#a5b6cc}
+.aura-chips span,.aura-phase-tab{background:#132238;border-color:var(--line);color:#a9bdd6}
+.aura-explore{background:#1d4e7b;color:#fff;border-color:#4389c2}
+.aura-orbit{background:radial-gradient(circle,#214c75,#101b2e 70%);border-color:#4779a5}
+.aura-ring{border-color:rgba(111,190,239,.42)}
+.aura-core{color:#dff3ff;text-shadow:0 0 24px #52c5ed55}
+.aura-phase-tab.is-active{background:#1b4269;border-color:#66baf0;color:#fff}
+.aura-phase-detail{background:#0b1422;border:1px solid var(--line);color:#a9bdd6}
+.aura-phase-detail h5{color:#edf4ff}
+.aura-phase-detail strong{color:#a7b9d0}
+.aura-phase-detail strong.is-building{color:#75d6b7}
+@media(max-width:760px){
+  .header{padding-left:20px;padding-right:20px}
+  .nav{background:rgba(9,15,25,.98);border:1px solid var(--line);box-shadow:0 18px 48px #0008}
+  .nav button,.nav a{color:#dce8f8}
+  .hero{padding-left:20px;padding-right:20px}
+  .hero-art{min-height:300px}
+  .work,.about,.contact{padding-left:20px;padding-right:20px}
+  .project-card,.project-tile{box-shadow:0 12px 34px #0004}
+}
+@media(prefers-reduced-motion:reduce){
+  .marquee div{animation:none}
+  .hero-art,.art-card,.project-tile,.project-card{transition:none!important}
+}
