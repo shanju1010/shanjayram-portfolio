@@ -503,3 +503,17 @@ html{scroll-padding-top:110px}
 }
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.project-tile.motion-item.motion-visible:hover,.credential-card.motion-item.motion-visible:hover{transform:translate3d(0,-8px,0);transition-delay:0ms}}
 @media(max-width:760px) and (prefers-reduced-motion:no-preference){.motion-item.motion-item:not(.motion-visible):not(:focus-within){transform:translate3d(0,28px,0);transition-delay:0ms}.motion-item.motion-item.motion-visible{transition-delay:0ms}}
+
+/* Portfolio refinements */
+.hero-role{margin:1.5rem 0 0;color:#d5a184;font-size:.75rem;font-weight:700;letter-spacing:.14em}
+.achievement-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:2rem 0;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)}
+.achievement-highlights>div{padding:1.35rem;background:#151416}
+.achievement-highlights span,.attendance-preview>span,.attendance-preview small{display:block;color:#c9977b;font-size:.67rem;letter-spacing:.12em}
+.achievement-highlights strong{display:block;margin:.8rem 0 .35rem;color:#f4eee9;font-size:1rem}
+.achievement-highlights p{margin:0;color:#bdb4ae;font-size:.84rem;line-height:1.5}
+.attendance-preview{display:flex;min-height:100%;width:100%;flex-direction:column;justify-content:space-between;box-sizing:border-box;padding:1.5rem;background:radial-gradient(circle at 80% 20%,#5d3e34 0,transparent 48%),#191719;color:#f6ece5;text-align:left}
+.attendance-preview strong{font-size:clamp(1.3rem,3vw,2.3rem);line-height:1.05;letter-spacing:-.04em}
+.attendance-preview strong span{color:#d1a084}
+.attendance-preview-case{min-height:220px;margin:2rem 0}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.project-tile{transition:transform .25s ease,box-shadow .25s ease}.project-tile:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(0,0,0,.2)}}
+@media (max-width:700px){.achievement-highlights{grid-template-columns:1fr}.achievement-highlights>div{padding:1rem}.hero-role{line-height:1.5}.attendance-preview{min-height:170px}}
