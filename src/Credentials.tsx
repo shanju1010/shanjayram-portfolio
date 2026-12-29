@@ -237,16 +237,16 @@ export default function Credentials(){
  const [expanded,setExpanded]=useState(false);
  const categories=['All','Course completion','Student credential','Award','Workshop participation','Event participation'];
  const [category,setCategory]=useState('All');
- const visible=credentials.filter(c=>(expanded||c.featured)&&(category==='All'||c.kind===category));
+ const visible=credentials.filter(c=>category==='All'||c.kind===category);
  return <section className="credentials" id="credentials" aria-labelledby="credentials-title">
   <div className="section-heading"><div><p className="eyebrow">02 / LEARNING & RECOGNITION</p><h2 id="credentials-title">Learning with <em>purpose.</em></h2></div><p>Selected course completions, an award,<br/>and hands-on learning experiences.</p></div>
   <div className="credentials-intro"><span>{credentials.filter(c=>c.featured).length} HIGHLIGHTS / {credentials.length} CREDENTIALS</span><p>Exploring AI, software and practical engineering through courses, workshops and competitions.</p></div>
-  {expanded&&<div className="credential-filters" role="group" aria-label="Filter credentials">{categories.map(kind=><button key={kind} type="button" aria-pressed={category===kind} onClick={()=>setCategory(kind)}>{kind==='All'?'All credentials':kind}</button>)}</div>}
-  <p className="credential-count" role="status">Showing {visible.length} {expanded?(visible.length===1?'credential':'credentials'):'highlights'}</p>
-  <div className="credentials-grid" id="credential-collection">{visible.map(c=><article className="credential-card" key={c.id}>
+  {expanded&&<div id="credential-collection"><div className="credential-filters" role="group" aria-label="Filter credentials">{categories.map(kind=><button key={kind} type="button" aria-pressed={category===kind} onClick={()=>setCategory(kind)}>{kind==='All'?'All credentials':kind}</button>)}</div>
+  <p className="credential-count" role="status">Showing {visible.length} {visible.length===1?'credential':'credentials'}</p>
+  <div className="credentials-grid">{visible.map(c=><article className="credential-card" key={c.id}>
    <a className="credential-image" href={`/certificates/${c.document}`} target="_blank" rel="noreferrer" aria-label={`View ${c.title} certificate in a new tab`}><img src={`/certificates/${c.id}-thumb.webp`} alt={`${c.title} certificate issued to Shanjayram M`} loading="lazy" decoding="async" width="640" height="480"/></a>
    <div className="credential-copy"><span className={`credential-kind ${c.kind==='Award'?'credential-award':''}`}>{c.kind==='Award'?<Award size={16} aria-hidden="true"/>:<BookOpen size={16} aria-hidden="true"/>}{c.kind}</span><h3>{c.title}</h3><p className="credential-issuer">{c.issuer}</p>{c.date&&<p className="credential-date">{c.date}</p>}<p className="credential-description">{c.description}</p><a className="credential-link" href={`/certificates/${c.document}`} target="_blank" rel="noreferrer" aria-label={`View ${c.title} certificate in a new tab`}>View certificate <ArrowUpRight size={18} aria-hidden="true"/></a></div>
-  </article>)}</div>
-  <div className="credentials-footer"><p>Course completions, awards and participation are labelled separately. Certificates open in a new tab.</p><button className="button button-outline" type="button" aria-expanded={expanded} aria-controls="credential-collection" onClick={()=>{setExpanded(!expanded);setCategory('All');if(expanded)document.getElementById('credentials')?.scrollIntoView({block:'start',behavior:'instant'})}}>{expanded?'Show highlights only':`View all ${credentials.length} credentials`} <ArrowUpRight size={18} aria-hidden="true"/></button></div>
+  </article>)}</div></div>}
+  <div className="credentials-footer"><p>Course completions, awards and participation are labelled separately. Certificates open in a new tab.</p><button className="button button-outline" type="button" aria-expanded={expanded} aria-controls="credential-collection" onClick={()=>{setExpanded(!expanded);setCategory('All');if(expanded)document.getElementById('credentials')?.scrollIntoView({block:'start',behavior:'instant'})}}>{expanded?'Hide Certificates':'View Certificates'} <ArrowUpRight size={18} aria-hidden="true"/></button></div>
  </section>
 }
